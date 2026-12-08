@@ -13,14 +13,14 @@
 		"node": "^24.11.1"
 	},
 	"devDependencies": {
-		"@types/node": "^26.2.0",
+		"@types/node": "^26.6.11",
 		"@ohm-js/cli": "^2.0.1",
-		"@types/vscode": "^1.125.0"
+		"@types/vscode": "^1.146.0"
 	},
 	"dependencies": {
 		"ohm-js": "^17.5.0",
-		"vscode-languageserver": "^10.1.0",
-		"vscode-languageserver-textdocument": "^1.0.12"
+		"vscode-languageserver": "^11.0.2",
+		"vscode-languageserver-textdocument": "^1.0.16"
 	},
 	"scripts": {}
 }

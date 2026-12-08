@@ -13,15 +13,15 @@
 		"vscode": "*"
 	},
 	"devDependencies": {
-		"@types/vscode": "^1.125.0",
-		"@types/node": "^26.2.0"
+		"@types/vscode": "^1.146.0",
+		"@types/node": "^26.6.11"
 	},
 	"dependencies": {
 		"ascii85": "^1.0.2",
-		"brace-expansion": "^5.0.9",
-		"glob": "^13.0.6",
-		"sharp": "^0.35.3",
-		"vscode-jsonrpc": "^9.0.1",
-		"vscode-languageclient": "^10.1.0"
+		"brace-expansion": "^5.1.4",
+		"glob": "^15.0.2",
+		"sharp": "^0.35.6",
+		"vscode-jsonrpc": "^10.0.2",
+		"vscode-languageclient": "^12.0.0"
 	}
 }
